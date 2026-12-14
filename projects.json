@@ -1,0 +1,12 @@
+[
+  {
+    "id": "lac",
+    "name": "LAC",
+    "title": "Linux Administration Center",
+    "status": "개발 중",
+    "summary": "Ubuntu의 시스템 상태를 확인하고 관리 작업과 Linux 명령의 관계를 학습하는 로컬 웹 콘솔",
+    "stack": ["Python", "Flask", "Jinja", "SQLite", "JavaScript", "Ubuntu"],
+    "features": ["서비스 상태와 최근 로그 조회", "파일 권한 변경과 결과 확인", "SSH 로그인 사건 분석 및 감사 기록"],
+    "verification": "기존 검증 기록 기준 회귀 테스트 49개 중 48개 통과, Textual 1개 생략. 브라우저 시각 검토와 실제 방화벽 변경은 미검증."
+  }
+]
