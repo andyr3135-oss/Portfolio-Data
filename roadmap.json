@@ -17,7 +17,7 @@
             "id": "shell",
             "status": "completed",
             "name": "LAC 공통 화면과 테마",
-            "evidence": "Chromium 네 해상도와 두 테마에서 화면 배치와 탐색 확인"
+            "evidence": "공통 제품 심볼과 화이트·차콜 테마 적용. Chromium 네 해상도와 두 테마에서 대시보드, 탐색 및 관리 화면 확인"
           },
           {
             "id": "host",
