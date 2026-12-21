@@ -2,16 +2,16 @@
   {
     "project": "lac",
     "suite": "M",
-    "updated_on": "2026-12-14",
+    "updated_on": "2026-12-21",
     "status": "in_progress",
-    "goal": "군의 폐쇄망 운영을 목표로 명령어 입력 없이 호스트를 관리하는 LAC 웹 콘솔을 구축한다. M 제품군이 공통 권한과 감사 규격을 사용해 시스템 관리, 보안 강화, 증적 출력, 관제, 데이터 복구와 교육을 연결하도록 한다. LAC는 일상 점검·기본 제어·결과 확인을 우선하고 영역별 심화 기능은 별도 제품으로 확장한다. LAC 기본 제어 검증 후 일반 사무직을 위한 Windows 업무용 제품의 용도를 먼저 기획하고 이후 M 제품군을 확장한다.",
+    "goal": "클라우드 보안 프로젝트의 첫 단계로 Ubuntu 운영 콘솔을 개발한다. LAC에서 실측한 상태와 화면의 차이, 조회 실패, 작업 후 검증을 개인 LLM Wiki에서 Data Studio 경험과 비교한다. 이후 TAC와 ITOC의 기록을 보태 공통 기준을 정하고 기존 제품을 개선한 뒤 최종 보안 제품에 적용한다. M 제품군은 폐쇄망 운영과 권한·감사 규격을 공유하는 후속 확장 후보로 관리한다.",
     "verification_policy": "완료는 명시한 범위의 구현과 검증 근거가 모두 있을 때만 부여한다. 격리된 테스트 대상만 사용하고 운영 정보는 공개 기록에서 제외한다.",
     "phases": [
       {
         "id": "console",
         "product": "LAC",
         "title": "로컬 호스트 운영 콘솔",
-        "status": "completed",
+        "status": "testing",
         "features": [
           {
             "id": "shell",
@@ -106,7 +106,7 @@
             "id": "shift-review",
             "status": "completed",
             "name": "교대 점검과 인수인계 집계 저장",
-            "evidence": "격리 DB에서 실패·미확인 집계, 감사 필터, 식별자 제외 및 인증 확인. Chromium에서 서비스 필터 이동 확인"
+            "evidence": "격리 DB에서 실패·미확인 집계, 감사 필터, 식별자 제외 및 인증 확인. Chromium에서 서비스 필터 이동 확인 2026-12-21에 서비스 목록 권한 거부 시 실패 건수는 비워 두고 나머지 집계를 보존하는 시험을 다시 통과했다."
           }
         ],
         "test_plan": [
@@ -619,6 +619,152 @@
         "completion_criteria": [
           "지원 환경별 설치·실행·복구 결과와 제한을 문서화한다.",
           "보안과 접근성 검토를 마치고 런타임별 재배포 의무를 확인한 뒤 배포 여부를 결정한다."
+        ]
+      }
+    ]
+  },
+  {
+    "project": "llm-wiki",
+    "suite": "클라우드 보안 프로젝트",
+    "updated_on": "2026-12-21",
+    "status": "in_progress",
+    "goal": "인프라 기초부터 네 제품의 개발 경험을 개인 LLM Wiki로 연결한다. 제품 간 비교에서 얻은 기준으로 기존 제품을 개선하고, 검증한 교훈을 다섯 번째 보안 제품과 최종 발표에 활용한다.",
+    "verification_policy": "수업 순서와 실제 진행 상태를 구분한다. 원문 일치, 코드 검사, 모의 시험, 실환경 검증과 사람의 결정을 각각 기록한다. 선택 심화인 멀티 에이전트 오케스트레이션은 필수 과정 완료 후 자율적으로 진행한다.",
+    "phases": [
+      {
+        "id": "course-projects",
+        "product": "인프라 프로젝트",
+        "title": "인프라 기초와 네 제품의 개발 경험",
+        "status": "in_progress",
+        "features": [
+          {
+            "id": "lac",
+            "name": "① Linux Administration Center",
+            "status": "in_progress",
+            "scope": "Linux 운영과 관리 작업의 결과 확인",
+            "evidence": "임시 DB와 대역으로 조회 공백과 정상 0건의 구분을 확인했다. 권한 작업의 실환경 검증은 남았다."
+          },
+          {
+            "id": "tac",
+            "name": "② Terminal Access Center",
+            "status": "planned",
+            "scope": "SSH 원격 접속과 SFTP 전송의 성공·중단·복구"
+          },
+          {
+            "id": "data-studio",
+            "name": "③ 개인 자유주제 · Data Studio",
+            "status": "in_progress",
+            "scope": "데이터 분석과 회선 사용률 판정의 근거 추적",
+            "evidence": "월별 비교와 CSV 출력의 합성 입력 시험 5건을 다시 확인했다. Windows 실기 검증은 별도다."
+          },
+          {
+            "id": "itoc",
+            "name": "④ IT Operations Center",
+            "status": "planned",
+            "scope": "기업 IT 티켓의 접수·배정·처리·종결과 역할별 접근"
+          }
+        ],
+        "test_plan": [
+          "Linux·네트워크·서버·클라우드 실습에서 각 제품이 해결할 문제를 정한다. 제품별 정상·실패 사례에 실행 환경과 근거를 연결한다."
+        ],
+        "completion_criteria": [
+          "네 제품 각각의 요구사항과 구현 결과, 확인한 범위, 미검증 사항을 근거와 함께 설명할 수 있다."
+        ]
+      },
+      {
+        "id": "knowledge",
+        "product": "개인 LLM Wiki",
+        "title": "개발 경험과 기술 문서를 질문별로 연결",
+        "status": "in_progress",
+        "features": [
+          {
+            "id": "first-cards",
+            "name": "LAC와 Data Studio의 초기 비교",
+            "status": "completed",
+            "evidence": "조회 공백, 업데이트 오류, 실행 대상, 경계값, AI 해설에 관한 다섯 주제를 두 제품의 기록과 연결했다."
+          },
+          {
+            "id": "sources",
+            "name": "인용 대조와 원문 변경 감지",
+            "status": "completed",
+            "evidence": "원문 21개, 인용 52개와 내부 링크 46개를 대조했다. 행 이동, 문구 삭제, 파일 변경과 누락, 끊긴 링크를 탐지했다."
+          },
+          {
+            "id": "compare",
+            "name": "네 제품의 강점·약점과 반복 오류 비교",
+            "status": "in_progress",
+            "scope": "TAC와 ITOC의 기록이 생기면 제품별 예외와 함께 비교표를 확장한다."
+          },
+          {
+            "id": "standards",
+            "name": "공통 개발 표준 수립",
+            "status": "in_progress",
+            "scope": "관측 범위와 판정 조건을 함께 표시하는 기준을 검토한다. 근거와 예외를 확인하고 채택 이유를 기록한다."
+          }
+        ],
+        "test_plan": [
+          "대표 질문을 검색해 근거까지 추적하고 원문이 달라진 카드를 찾아 다시 검토한다."
+        ],
+        "completion_criteria": [
+          "네 제품의 차이를 설명하고 채택한 표준의 근거, 적용 범위, 검증 방법을 위키에서 찾을 수 있다."
+        ]
+      },
+      {
+        "id": "improve",
+        "product": "기존 제품",
+        "title": "기존 제품 개선과 경험 재축적",
+        "status": "planned",
+        "features": [
+          {
+            "id": "before-after",
+            "name": "기존 제품 한 개 이상 개선",
+            "status": "planned",
+            "scope": "채택한 기준이 필요한 문제를 재현하고 같은 조건에서 수정 전후를 비교한다."
+          },
+          {
+            "id": "feedback",
+            "name": "실제 결과와 새로운 교훈 기록",
+            "status": "planned",
+            "scope": "원래 제안, 변경 이유, 추가 발견, 남은 검증을 원문과 다시 연결한다."
+          }
+        ],
+        "test_plan": [
+          "변경 전후에 동일 입력을 사용해 화면과 실제 결과를 비교하고 예외 조건을 다시 검사한다."
+        ],
+        "completion_criteria": [
+          "개선한 제품 한 개 이상의 재현 자료와 전후 검증 결과가 다음 제품의 개발 지시서에 연결된다."
+        ]
+      },
+      {
+        "id": "security",
+        "product": "보안 제품",
+        "title": "⑤ 보안 제품 개발과 최종 기술 발표",
+        "status": "planned",
+        "features": [
+          {
+            "id": "brief",
+            "name": "주제 선택과 개발 지시서",
+            "status": "planned",
+            "scope": "FAC 방화벽 관리, KSC 보안 점검, SOC 보안 관제 또는 자율 보안 주제 중 하나를 정한다. 수업의 FAC와 KSC 참고 모델은 AI 미탑재다."
+          },
+          {
+            "id": "build",
+            "name": "보안 제품 구현과 검증",
+            "status": "planned",
+            "scope": "업무 시나리오와 안전한 시험 환경을 정하고 앞서 채택한 기준을 적용한다."
+          },
+          {
+            "id": "presentation",
+            "name": "최종 기술 발표와 포트폴리오",
+            "status": "planned",
+            "scope": "근거에서 출발해 본인의 선택과 효과, 검증 한계까지 설명한다."
+          }
+        ],
+        "test_plan": [
+          "개발 지시서의 성공 조건과 실제 결과를 대조하고 발표 자료의 주장마다 공개 가능한 증거를 확인한다."
+        ],
+        "completion_criteria": [
+          "보안 제품에서 재사용한 판단과 검증 결과를 발표하고 포트폴리오에 남긴다."
         ]
       }
     ]

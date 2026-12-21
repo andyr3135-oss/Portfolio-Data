@@ -1,5 +1,12 @@
 [
   {
+    "project": "llm-wiki",
+    "recorded_on": "2026-12-21",
+    "title": "LAC와 Data Studio에서 개인 LLM Wiki 시작",
+    "change": "두 제품의 기록을 다섯 질문으로 묶었다. 0건을 판단할 때 자료를 읽었는지, 기준값까지 포함해서 세는지 비교했다. 원문이 바뀌면 다시 살필 카드를 찾도록 했다.",
+    "verification": "지정한 행의 인용 52개와 내부 링크 46개를 확인했다. LAC의 격리 시험 4건과 Data Studio의 월별 비교 및 CSV 시험 5건을 재실행했다. 제품 개선 전후 비교는 다음 과정이다."
+  },
+  {
     "project": "data-studio",
     "recorded_on": "2026-12-15",
     "title": "Data Studio 공개 기록 연동과 날짜 검증 보강",
