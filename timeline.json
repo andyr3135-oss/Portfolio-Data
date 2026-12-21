@@ -1,5 +1,13 @@
 [
   {
+    "project": "lac",
+    "recorded_on": "2026-12-21",
+    "commit": "f6ced1282ac1628ee865f01d427a366d0b0abfc1",
+    "title": "클라우드 보안 프로젝트 흐름 정리와 LAC 조회·수집·워커 회귀 시험 4건 재확인",
+    "change": "프로젝트 구성 관련 파일 4개 변경",
+    "verification": "검증 결과 별도 확인 필요"
+  },
+  {
     "project": "llm-wiki",
     "recorded_on": "2026-12-21",
     "title": "LAC와 Data Studio에서 개인 LLM Wiki 시작",
