@@ -2,6 +2,14 @@
   {
     "project": "lac",
     "recorded_on": "2026-12-21",
+    "commit": "fd6c7ad514f2a6c49a116c7e167be5d4e3db962f",
+    "title": "교대 점검 갱신 실패 시 마지막 기준 시각과 집계를 유지하고 측정 복구 후 연속 표본으로 전송률을 다시 계산하도록 개선",
+    "change": "웹 콘솔, 테스트, 프로젝트 구성 관련 파일 7개 변경",
+    "verification": "검증 결과 별도 확인 필요"
+  },
+  {
+    "project": "lac",
+    "recorded_on": "2026-12-21",
     "commit": "f6ced1282ac1628ee865f01d427a366d0b0abfc1",
     "title": "클라우드 보안 프로젝트 흐름 정리와 LAC 조회·수집·워커 회귀 시험 4건 재확인",
     "change": "LAC를 첫 프로젝트로 두고 Data Studio와 비교한 경험을 개인 LLM Wiki에 연결했다. 네 제품의 공통 표준을 세우고 기존 제품을 개선한 뒤 보안 제품에 적용하는 과정을 정리했다.",
