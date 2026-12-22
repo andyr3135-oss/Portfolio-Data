@@ -98,6 +98,13 @@
     "verification": "Ubuntu Chromium에서 합성 매출 자료로 한 번에 이어지는 흐름, 보고서 절 구성과 차트, 사용자 문자열 이스케이프, HTML 저장을 자동 시험으로 확인했다. 한국어·영어 A4 PDF를 두 차례 육안 검토하고 기존 시험 전체를 다시 통과했다. Windows 인쇄 창과 실제 업무 자료 검증은 남았다."
   },
   {
+    "project": "data-studio",
+    "recorded_on": "2026-12-22",
+    "title": "Data Studio 소스 저장소 공개",
+    "change": "소스 저장소를 공개 GitHub 저장소로 열고 README에 대표 화면, 흐름도, 기능표, 화면 갤러리, 보고서 구성과 검증 기록을 정리했다.",
+    "verification": "공개 전 main의 커밋 기록 전체에서 계정 경로, 개인 이메일, 비밀·DB·모델 파일이 없음을 확인했다. 예제와 화면은 합성 자료다."
+  },
+  {
     "project": "lac",
     "recorded_on": "2026-12-21",
     "commit": "7a359ff0a72f1a58aef96a50411b35712d03846f",
