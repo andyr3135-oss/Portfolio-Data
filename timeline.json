@@ -1,5 +1,13 @@
 [
   {
+    "project": "lac",
+    "recorded_on": "2026-12-23",
+    "commit": "1f3f8f2a89508a79f749aed9f4e284d33be1c6d0",
+    "title": "PLAC 이름과 고래 심볼 적용, 설명 문구를 줄인 화면 정리",
+    "change": "관리 기능, 문서, 웹 콘솔, 프로젝트 구성 관련 파일 36개 변경",
+    "verification": "검증 결과 별도 확인 필요"
+  },
+  {
     "project": "tac",
     "recorded_on": "2026-12-23",
     "commit": "2b173d701837414c42088a79f26824aed21ddb45",
