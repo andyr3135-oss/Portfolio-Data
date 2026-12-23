@@ -61,6 +61,13 @@
     "verification": "Ubuntu Chromium에서 답하지 않는 저장 요청과 실제로 종료한 서버로 고치기 전후를 비교했다. 네 해상도와 두 언어, 두 테마 16개 조합과 기존 시험 전체를 확인했다. 느린 디스크와 Windows 11은 확인하지 않았다."
   },
   {
+    "project": "data-studio",
+    "recorded_on": "2026-12-23",
+    "title": "PDAS 이름과 고래 심볼 적용",
+    "change": "제품 이름을 PDAS로 바꾸고 네 제품이 함께 쓰는 고래 심볼과 테마 전환 버튼을 넣었다. 제목 아래의 설명 문구를 없애 화면을 간결하게 했다. 계산 방식과 저장 형식은 그대로다.",
+    "verification": "Ubuntu Chromium에서 기존 브라우저 시험과 화면 촬영 검사 8단계가 통과했다. 새로 찍은 화면을 육안으로 검토했다. Windows 11은 확인하지 않았다."
+  },
+  {
     "project": "tac",
     "recorded_on": "2026-12-22",
     "commit": "c73992fa301ec8979240d29b8e0d3587d3240483",
