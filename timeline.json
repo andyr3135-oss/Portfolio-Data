@@ -1,5 +1,13 @@
 [
   {
+    "project": "lac",
+    "recorded_on": "2026-12-28",
+    "commit": "ea4315a4c9d9c0d57da5511fa5d5821beecd2b32",
+    "title": "서비스 장애와 디스크·메모리 부족을 PIOC 요청으로 자동 접수하고 다른 서버도 감시",
+    "change": "관리 기능, 웹 콘솔, 테스트, 프로젝트 구성 관련 파일 14개 변경",
+    "verification": "검증 결과 별도 확인 필요"
+  },
+  {
     "project": "tac",
     "recorded_on": "2026-12-23",
     "commit": "9dae6e6c900215c94ce8a02952e97fffd378ea14",
