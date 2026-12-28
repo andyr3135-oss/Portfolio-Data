@@ -46,6 +46,13 @@
     "verification": "자동 시험과 기존 브라우저 시험이 통과했다. 가상 데이터로 PIOC와 함께 켜 연결부터 A4 2쪽 출력까지 확인했다. 실제 업무 기록과 Windows 11은 확인하지 않았다."
   },
   {
+    "project": "data-studio",
+    "recorded_on": "2026-12-28",
+    "title": "네 제품 전체 시연 GIF 추가",
+    "change": "README에 네 제품이 이어지는 전체 시연 GIF를 넣었다. 제품 동작은 그대로다.",
+    "verification": "격리 VM과 가상 데이터로 장애 접수부터 월간 보고서까지 한 번에 이어 확인했다. 실제 업무 기록으로는 확인하지 않았다."
+  },
+  {
     "project": "tac",
     "recorded_on": "2026-12-23",
     "commit": "9dae6e6c900215c94ce8a02952e97fffd378ea14",
