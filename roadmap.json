@@ -958,7 +958,7 @@
             "status": "in_progress",
             "name": "네 제품을 하나의 업무 흐름으로 연결",
             "scope": "PLAC의 장애 감지, PIOC의 접수와 배정, PTAC의 접속과 처리, PDAS의 월간 보고서를 잇는다.",
-            "evidence": "PLAC, PIOC, PTAC 사이의 접수부터 회복까지를 격리 VM에서 확인했다. PIOC 처리 기록을 PDAS 월간 보고서로 보내는 기능과 네 제품 전체 시연은 남았다."
+            "evidence": "PLAC, PIOC, PTAC 사이의 접수부터 회복까지를 격리 VM에서 확인했다. PIOC 요청 기록을 PDAS 월간 보고서로 만드는 흐름을 가상 데이터로 확인했다. 네 제품 전체 시연은 남았다."
           }
         ],
         "test_plan": [
