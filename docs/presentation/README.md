@@ -4,11 +4,11 @@ PPT 5개의 원본 위치와 웹사이트용 파일이다. PLAC, PTAC, PDAS, PIO
 
 | 키 | 발표 | 장수 | 원본 | 웹사이트용 |
 | --- | --- | --- | --- | --- |
-| wiki | LLM WIKI | 13 | [PPT](LLM-WIKI.pptx) · [PDF](LLM-WIKI.pdf) | `web/wiki/` |
-| plac | PLAC | 13 | [PPT](https://github.com/andyr3135-oss/LAC/blob/main/docs/presentation/PLAC.pptx) · [PDF](https://github.com/andyr3135-oss/LAC/blob/main/docs/presentation/PLAC.pdf) | `web/plac/` |
-| ptac | PTAC | 12 | [PPT](https://github.com/andyr3135-oss/Terminal-Access-Center-TAC/blob/main/docs/presentation/PTAC.pptx) · [PDF](https://github.com/andyr3135-oss/Terminal-Access-Center-TAC/blob/main/docs/presentation/PTAC.pdf) | `web/ptac/` |
-| pdas | PDAS | 12 | [PPT](https://github.com/andyr3135-oss/Data-Studio/blob/main/docs/presentation/PDAS.pptx) · [PDF](https://github.com/andyr3135-oss/Data-Studio/blob/main/docs/presentation/PDAS.pdf) | `web/pdas/` |
-| pioc | PIOC | 19 | [PPT](https://github.com/andyr3135-oss/IT-Operations-Center-ITOC/blob/main/docs/presentation/PIOC.pptx) · [PDF](https://github.com/andyr3135-oss/IT-Operations-Center-ITOC/blob/main/docs/presentation/PIOC.pdf) | `web/pioc/` |
+| wiki | LLM WIKI | 14 | [PPT](LLM-WIKI.pptx) · [PDF](LLM-WIKI.pdf) | `web/wiki/` |
+| plac | PLAC | 9 | [PPT](https://github.com/andyr3135-oss/LAC/blob/main/docs/presentation/PLAC.pptx) · [PDF](https://github.com/andyr3135-oss/LAC/blob/main/docs/presentation/PLAC.pdf) | `web/plac/` |
+| ptac | PTAC | 8 | [PPT](https://github.com/andyr3135-oss/Terminal-Access-Center-TAC/blob/main/docs/presentation/PTAC.pptx) · [PDF](https://github.com/andyr3135-oss/Terminal-Access-Center-TAC/blob/main/docs/presentation/PTAC.pdf) | `web/ptac/` |
+| pdas | PDAS | 8 | [PPT](https://github.com/andyr3135-oss/Data-Studio/blob/main/docs/presentation/PDAS.pptx) · [PDF](https://github.com/andyr3135-oss/Data-Studio/blob/main/docs/presentation/PDAS.pdf) | `web/pdas/` |
+| pioc | PIOC | 10 | [PPT](https://github.com/andyr3135-oss/IT-Operations-Center-ITOC/blob/main/docs/presentation/PIOC.pptx) · [PDF](https://github.com/andyr3135-oss/IT-Operations-Center-ITOC/blob/main/docs/presentation/PIOC.pdf) | `web/pioc/` |
 
 ## 웹사이트용 파일
 
