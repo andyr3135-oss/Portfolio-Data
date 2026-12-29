@@ -4,7 +4,24 @@
 
 # Network.Log · 클라우드 보안 프로젝트
 
-[웹사이트 화면](#웹사이트-화면) · [현재 집중하는 작업](#현재-집중하는-작업) · [전체 진행 흐름](#전체-진행-흐름) · [공개 기록 관리](#공개-기록-관리) · [Claude 최신화 지침](#claude-최신화-지침) · [Network.Log 로드맵](#networklog-로드맵)
+[PPT 모아 보기](#ppt-모아-보기) · [웹사이트 화면](#웹사이트-화면) · [현재 집중하는 작업](#현재-집중하는-작업) · [전체 진행 흐름](#전체-진행-흐름) · [공개 기록 관리](#공개-기록-관리) · [Claude 최신화 지침](#claude-최신화-지침) · [Network.Log 로드맵](#networklog-로드맵)
+
+## PPT 모아 보기
+
+표지를 누르면 PDF가 열립니다.
+
+<table>
+  <tr>
+    <td align="center"><a href="docs/presentation/LLM-WIKI.pdf"><img src="docs/presentation/web/wiki/01.webp" alt="LLM WIKI PPT 표지, 누르면 PDF 열기" width="280"></a><br><b>LLM WIKI</b> · 14장<br><a href="docs/presentation/LLM-WIKI.pdf">바로 보기</a> · <a href="docs/presentation/LLM-WIKI.pptx?raw=true">PPT 내려받기</a></td>
+    <td align="center"><a href="https://github.com/andyr3135-oss/LAC/blob/main/docs/presentation/PLAC.pdf"><img src="docs/presentation/web/plac/01.webp" alt="PLAC PPT 표지, 누르면 PDF 열기" width="280"></a><br><b>PLAC</b> · 9장<br><a href="https://github.com/andyr3135-oss/LAC/blob/main/docs/presentation/PLAC.pdf">바로 보기</a> · <a href="https://github.com/andyr3135-oss/LAC/raw/main/docs/presentation/PLAC.pptx">PPT 내려받기</a> · <a href="https://github.com/andyr3135-oss/LAC">저장소</a></td>
+    <td align="center"><a href="https://github.com/andyr3135-oss/Terminal-Access-Center-TAC/blob/main/docs/presentation/PTAC.pdf"><img src="docs/presentation/web/ptac/01.webp" alt="PTAC PPT 표지, 누르면 PDF 열기" width="280"></a><br><b>PTAC</b> · 8장<br><a href="https://github.com/andyr3135-oss/Terminal-Access-Center-TAC/blob/main/docs/presentation/PTAC.pdf">바로 보기</a> · <a href="https://github.com/andyr3135-oss/Terminal-Access-Center-TAC/raw/main/docs/presentation/PTAC.pptx">PPT 내려받기</a> · <a href="https://github.com/andyr3135-oss/Terminal-Access-Center-TAC">저장소</a></td>
+  </tr>
+  <tr>
+    <td align="center"><a href="https://github.com/andyr3135-oss/Data-Studio/blob/main/docs/presentation/PDAS.pdf"><img src="docs/presentation/web/pdas/01.webp" alt="PDAS PPT 표지, 누르면 PDF 열기" width="280"></a><br><b>PDAS</b> · 8장<br><a href="https://github.com/andyr3135-oss/Data-Studio/blob/main/docs/presentation/PDAS.pdf">바로 보기</a> · <a href="https://github.com/andyr3135-oss/Data-Studio/raw/main/docs/presentation/PDAS.pptx">PPT 내려받기</a> · <a href="https://github.com/andyr3135-oss/Data-Studio">저장소</a></td>
+    <td align="center"><a href="https://github.com/andyr3135-oss/IT-Operations-Center-ITOC/blob/main/docs/presentation/PIOC.pdf"><img src="docs/presentation/web/pioc/01.webp" alt="PIOC PPT 표지, 누르면 PDF 열기" width="280"></a><br><b>PIOC</b> · 10장<br><a href="https://github.com/andyr3135-oss/IT-Operations-Center-ITOC/blob/main/docs/presentation/PIOC.pdf">바로 보기</a> · <a href="https://github.com/andyr3135-oss/IT-Operations-Center-ITOC/raw/main/docs/presentation/PIOC.pptx">PPT 내려받기</a> · <a href="https://github.com/andyr3135-oss/IT-Operations-Center-ITOC">저장소</a></td>
+    <td align="center"><a href="https://github.com/andyr3135-oss/dot-whale/blob/main/docs/presentation/dot-whale.pdf"><img src="docs/presentation/web/whale/01.webp" alt="dot-whale PPT 표지, 누르면 PDF 열기" width="280"></a><br><b>dot-whale</b> · 6장<br><a href="https://github.com/andyr3135-oss/dot-whale/blob/main/docs/presentation/dot-whale.pdf">바로 보기</a> · <a href="https://github.com/andyr3135-oss/dot-whale/raw/main/docs/presentation/dot-whale.pptx">PPT 내려받기</a> · <a href="https://github.com/andyr3135-oss/dot-whale">저장소</a></td>
+  </tr>
+</table>
 
 ## 웹사이트 메인
 
