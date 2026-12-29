@@ -9,7 +9,7 @@ PPT 6개의 원본 위치와 웹사이트용 파일이다. PLAC, PTAC, PDAS, PIO
 | ptac | PTAC | 8 | [PPT](https://github.com/andyr3135-oss/Terminal-Access-Center-TAC/blob/main/docs/presentation/PTAC.pptx) · [PDF](https://github.com/andyr3135-oss/Terminal-Access-Center-TAC/blob/main/docs/presentation/PTAC.pdf) | `web/ptac/` |
 | pdas | PDAS | 8 | [PPT](https://github.com/andyr3135-oss/Data-Studio/blob/main/docs/presentation/PDAS.pptx) · [PDF](https://github.com/andyr3135-oss/Data-Studio/blob/main/docs/presentation/PDAS.pdf) | `web/pdas/` |
 | pioc | PIOC | 10 | [PPT](https://github.com/andyr3135-oss/IT-Operations-Center-ITOC/blob/main/docs/presentation/PIOC.pptx) · [PDF](https://github.com/andyr3135-oss/IT-Operations-Center-ITOC/blob/main/docs/presentation/PIOC.pdf) | `web/pioc/` |
-| whale | dot-whale | 6 | [PPT](https://github.com/andyr3135-oss/dot-whale/blob/main/docs/presentation/dot-whale.pptx) · [PDF](https://github.com/andyr3135-oss/dot-whale/blob/main/docs/presentation/dot-whale.pdf) | `web/whale/` |
+| whale | dot-whale | 7 | [PPT](https://github.com/andyr3135-oss/dot-whale/blob/main/docs/presentation/dot-whale.pptx) · [PDF](https://github.com/andyr3135-oss/dot-whale/blob/main/docs/presentation/dot-whale.pdf) | `web/whale/` |
 
 ## 웹사이트용 파일
 
