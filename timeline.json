@@ -2,6 +2,14 @@
   {
     "project": "lac",
     "recorded_on": "2026-12-29",
+    "commit": "3980b0a5a27562b1edd8611da6780e123ac2756b",
+    "title": "디스크·메모리 부족 기준의 정확한 경계를 회귀 시험으로 고정",
+    "change": "테스트, 프로젝트 구성 관련 파일 2개 변경",
+    "verification": "검증 결과 별도 확인 필요"
+  },
+  {
+    "project": "lac",
+    "recorded_on": "2026-12-29",
     "commit": "0b0fa83e3b0263f92eb7208ea918e1b956af7e86",
     "title": "PLAC 발표 자료를 읽는 포트폴리오용 9장으로 최신화",
     "change": "문서, 프로젝트 구성 관련 파일 3개 변경",
