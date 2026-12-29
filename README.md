@@ -96,7 +96,7 @@ Claude에서 최신화 요청을 받으면 projects.json의 id와 timeline.json�
 
 ## 발표 자료
 
-PPT 5개의 원본 위치와 웹사이트용 그림, 영상은 [docs/presentation](docs/presentation/README.md)에 있다. 웹사이트에 발표 자료를 넣거나 최신화할 때 이 폴더의 `web/`을 사용한다.
+PPT 6개의 원본 위치와 웹사이트용 그림, 영상은 [docs/presentation](docs/presentation/README.md)에 있다. 웹사이트에 발표 자료를 넣거나 최신화할 때 이 폴더의 `web/`을 사용한다.
 
 ## Claude 최신화 지침
 
