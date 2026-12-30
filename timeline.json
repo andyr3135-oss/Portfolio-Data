@@ -1,5 +1,21 @@
 [
   {
+    "project": "lac",
+    "recorded_on": "2026-12-30",
+    "commit": "b5567537fe079c8ba73da497c4b3dfcaf70123da",
+    "title": "PLAC 저장소 첫 화면을 가볍게 정리",
+    "change": "문서, 프로젝트 구성 관련 파일 7개 변경",
+    "verification": "검증 결과 별도 확인 필요"
+  },
+  {
+    "project": "lac",
+    "recorded_on": "2026-12-30",
+    "commit": "5dff43e13226a809808ea8e9d3d0234fb9ee82ad",
+    "title": "PLAC 발표 자료를 새 디자인 화면과 스윔레인으로 최신화",
+    "change": "문서, 프로젝트 구성 관련 파일 3개 변경",
+    "verification": "검증 결과 별도 확인 필요"
+  },
+  {
     "project": "itoc",
     "recorded_on": "2026-12-30",
     "commit": "b0571e9276e19acbe3a422f4bf2b3b553af0d566",
