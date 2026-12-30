@@ -11,12 +11,12 @@
 <table>
   <tr><th>개발 로드맵</th><th>야간 모드</th></tr>
   <tr>
-    <td><img src="screenshots/network-log-roadmap.png" alt="해도 모양의 개발 로드맵과 PLAC 기반 구축, LLM Wiki 및 고도화 두 열"></td>
+    <td><img src="screenshots/network-log-roadmap.png" alt="햇살이 드는 바닷속 그림 위에 단계별 막대로 이어진 개발 로드맵과 PLAC 기반 구축, LLM Wiki 및 고도화 두 열"></td>
     <td><img src="screenshots/network-log-night.png" alt="밤바다와 달, 도시 불빛이 보이는 지구본 첫 화면"></td>
   </tr>
   <tr><th>날짜별 기록</th><th>개인 LLM Wiki 구성도</th></tr>
   <tr>
-    <td><img src="screenshots/network-log-records.png" alt="9월부터 12월까지 기록 146건을 날짜별 점으로 표시한 달력"></td>
+    <td><img src="screenshots/network-log-records.png" alt="9월부터 12월까지 기록 150건을 날짜별 점으로 표시한 달력"></td>
     <td><img src="screenshots/network-log-llm-wiki.png" alt="네 제품의 기록이 다섯 질문 카드를 거쳐 공통 기준으로 이어지는 구성도"></td>
   </tr>
   <tr><th>기술</th><th>휴대폰 폭</th></tr>
