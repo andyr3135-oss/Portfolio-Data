@@ -31,6 +31,20 @@
     "verification": "회귀 시험 161건(1건 제외)과 네 해상도·두 테마 브라우저 검사가 통과했다. 관리 기능을 바꾸지 않아 격리 VM 관리 작업 시험은 다시 하지 않았다."
   },
   {
+    "project": "data-studio",
+    "recorded_on": "2026-12-29",
+    "title": "PDAS 발표 자료를 보고서 구성 9장으로 최신화",
+    "change": "발표 자료 PPT와 PDF를 보고서 구성의 9장으로 바꿨다.",
+    "verification": "장표 화면과 파일 형식을 확인했다. 실제 PowerPoint에서의 영상 재생은 확인하지 않았다."
+  },
+  {
+    "project": "data-studio",
+    "recorded_on": "2026-12-29",
+    "title": "PDAS 발표 자료를 읽는 포트폴리오용 8장으로 최신화",
+    "change": "발표 자료 PPT와 PDF를 읽는 포트폴리오용 8장으로 바꿨다.",
+    "verification": "올린 파일이 원본과 같은지 확인했다. 실제 PowerPoint에서의 영상 재생은 확인하지 않았다."
+  },
+  {
     "project": "lac",
     "recorded_on": "2026-12-29",
     "commit": "db95ce110c84b2abf1e74be137722fa1ad7c278b",
@@ -84,6 +98,20 @@
     "title": "PLAC 발표 자료를 읽는 포트폴리오용 9장으로 최신화",
     "change": "문서, 프로젝트 구성 관련 파일 3개 변경",
     "verification": "검증 결과 별도 확인 필요"
+  },
+  {
+    "project": "data-studio",
+    "recorded_on": "2026-12-28",
+    "title": "PDAS 발표 자료를 핵심 12장으로 최신화",
+    "change": "발표 자료 PPT와 PDF를 핵심만 남긴 12장으로 바꾸고 글꼴을 Pretendard로 통일했다.",
+    "verification": "올린 파일이 원본과 같은지 확인했다. 실제 PowerPoint에서의 영상 재생은 확인하지 않았다."
+  },
+  {
+    "project": "data-studio",
+    "recorded_on": "2026-12-28",
+    "title": "PDAS 발표 자료 추가",
+    "change": "발표 자료 PPT 13장과 PDF를 발표 자료 폴더에 추가하고 README에서 연결했다.",
+    "verification": "올린 파일이 원본과 같은지 확인했다. 실제 PowerPoint에서의 영상 재생은 확인하지 않았다."
   },
   {
     "project": "lac",
