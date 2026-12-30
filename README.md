@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="docs/screenshots/network-log-hero.png" alt="Network.Log 첫 화면: 필요한 도구를 직접 만들며 배우는 엔지니어라는 소개와 자격증. 아침 바다 위 지구본에 Cisco 네트워크부터 LLM Wiki까지 프로젝트 지점이 이어진다">
+  <img src="docs/screenshots/network-log-hero.webp" alt="Network.Log 첫 화면: 필요한 도구를 직접 만들며 배우는 엔지니어라는 소개와 자격증. 아침 바다 위 지구본에 Cisco 네트워크부터 LLM Wiki까지 프로젝트 지점이 이어진다">
 </p>
 
 # Network.Log · 클라우드 보안 프로젝트
@@ -31,25 +31,7 @@
 
 ## 웹사이트 화면
 
-2026-12-30에 최신화한 화면입니다. 이름과 연락처는 가렸습니다.
-
-<table>
-  <tr><th>개발 로드맵</th><th>야간 모드</th></tr>
-  <tr>
-    <td><img src="docs/screenshots/network-log-roadmap.png" alt="해도 모양의 개발 로드맵과 PLAC 기반 구축, LLM Wiki 및 고도화 두 열"></td>
-    <td><img src="docs/screenshots/network-log-night.png" alt="밤바다와 달, 도시 불빛이 보이는 지구본 첫 화면"></td>
-  </tr>
-  <tr><th>날짜별 기록</th><th>개인 LLM Wiki 구성도</th></tr>
-  <tr>
-    <td><img src="docs/screenshots/network-log-records.png" alt="9월부터 12월까지 기록 146건을 날짜별 점으로 표시한 달력"></td>
-    <td><img src="docs/screenshots/network-log-llm-wiki.png" alt="네 제품의 기록이 다섯 질문 카드를 거쳐 공통 기준으로 이어지는 구성도"></td>
-  </tr>
-  <tr><th>기술</th><th>휴대폰 폭</th></tr>
-  <tr>
-    <td><img src="docs/screenshots/network-log-skills.png" alt="데이터 검증, 제품 개발, 리눅스, 서버, 네트워크가 바다 층으로 쌓인 기술"></td>
-    <td align="center"><img src="docs/screenshots/network-log-mobile.png" width="240" alt="390px 폭의 첫 화면"></td>
-  </tr>
-</table>
+사이트의 로드맵, 야간 모드, 날짜별 기록, 위키 구성도, 기술, 휴대폰 화면과 네 제품의 화면은 [Network.Log 화면 모음](docs/SCREENS.md)에 있습니다.
 
 | 항목 | 사이트에 표시된 내용 | 이 저장소의 최신 기록 |
 | --- | --- | --- |
@@ -61,33 +43,13 @@
 | Data Studio → PDAS | 분석이 쌓이면 자라는 고래 수족관, PIOC 요청 기록으로 만드는 월간 보고서. | 같음 |
 | LLM Wiki | 원문 58개, 인용 244개, 내부 링크 153개. 네 제품 비교와 공통 기준 5개 채택, 세 제품에 적용. | 같음 |
 
-사이트에 반영한 네 제품의 화면입니다. 서버와 사람, 요청은 모두 시험용입니다.
-
-<table>
-  <tr><th>PLAC 대시보드</th><th>PTAC 작업 공간</th></tr>
-  <tr>
-    <td><img src="docs/screenshots/plac-dashboard.png" alt="PLAC 대시보드: 자원 카드와 실시간 추이, 호스트 정보"></td>
-    <td><img src="docs/screenshots/ptac-workspace.png" alt="PTAC: 서버 목록과 나란히 연 터미널"></td>
-  </tr>
-  <tr><th>PDAS 결론과 향후 계획</th><th>PIOC 관리자 운영 현황</th></tr>
-  <tr>
-    <td><img src="docs/screenshots/pdas-conclusion.png" alt="PDAS: 한 줄 결론과 강점, 약점"></td>
-    <td><img src="docs/screenshots/itoc-control.png" alt="처리 중 요청 수, 승인 대기열, 담당자 근무와 오늘 당직"></td>
-  </tr>
-  <tr><th>PIOC 사원 요청 접수</th><th></th></tr>
-  <tr>
-    <td><img src="docs/screenshots/itoc-new.png" alt="사진 첨부와 자동 분류 미리보기가 있는 요청 접수 화면"></td>
-    <td></td>
-  </tr>
-</table>
-
 ## 현재 집중하는 작업
 
 네 제품의 화면 이름을 PLAC(LAC), PTAC(TAC), PDAS(Data Studio), PIOC(ITOC)로 바꿨습니다. 아래 글은 이전 이름을 함께 씁니다. ② PTAC는 여러 터미널을 한 화면에서 쓰는 작업 공간으로 다시 설계했습니다.
 
 네 제품이 이제 이어집니다. PLAC가 서버 장애를 찾으면 PIOC에 요청이 생기고, 담당자는 그 요청에서 PTAC로 접속해 고친 결과를 돌려보냅니다. 한 달의 요청 기록은 PDAS가 월간 보고서로 만듭니다. 격리한 시험 서버의 웹 서비스를 실제로 멈춰 이 흐름을 처음부터 끝까지 확인했습니다.
 
-<p align="center"><img src="docs/screenshots/four-products-demo.gif" alt="PLAC가 멈춘 웹 서비스를 찾아 PIOC에 접수하고, 담당자가 PTAC로 고친 뒤 PDAS 월간 보고서에 집계되는 시연"></p>
+<p align="center"><a href="https://raw.githubusercontent.com/andyr3135-oss/Portfolio-Data/main/docs/screenshots/four-products-demo.gif"><img src="docs/screenshots/four-products-demo.webp" alt="PLAC가 멈춘 웹 서비스를 찾아 PIOC에 접수하고, 담당자가 PTAC로 고친 뒤 PDAS 월간 보고서에 집계되는 시연 (정지 그림, 누르면 재생)" width="640"></a><br>▶ 그림을 누르면 시연이 재생됩니다 (2.3MB)</p>
 
 기다리는 시간은 줄였습니다. 요청과 사람은 가상입니다.
 
