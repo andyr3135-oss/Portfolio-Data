@@ -69,6 +69,10 @@
 | 최종 기술 발표와 포트폴리오 | 과거 경험을 활용해 무엇을 다르게 만들었는지 설명 |
 | 선택 심화 | 멀티 에이전트 오케스트레이션 |
 
+개인 LLM Wiki가 네 제품의 경험을 다음 개발로 잇는 순서입니다. 누르면 크게 보입니다.
+
+<p align="center"><a href="docs/screenshots/swimlane-wiki.webp"><img src="docs/screenshots/swimlane-wiki.webp" alt="스윔레인: 개발자, AI, 프로그램이 원문을 모으고, 대조하고, 비교하고, 적용하며 시험 기록이 다음 비교의 원문이 된다"></a></p>
+
 ## 공개 기록 관리
 
 Claude에서 최신화 요청을 받으면 projects.json의 id와 timeline.json의 project를 연결한다. recorded_on은 기록을 정리한 날짜다. 개발 완료일로 추정하지 않는다. 기존 웹사이트 디자인과 수동 작성 내용을 보존하고 동일 프로젝트·기록일·제목의 중복을 피한다. 기술 목록은 stack에서 집계한다. 검증 범위와 미검증 항목을 유지한다. 접근할 수 없는 자료나 결과는 추정하지 않는다.
