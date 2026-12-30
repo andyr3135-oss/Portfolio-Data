@@ -93,6 +93,22 @@
     "verification": "검증 결과 별도 확인 필요"
   },
   {
+    "project": "tac",
+    "recorded_on": "2026-12-29",
+    "commit": "1346304eb00822d90455f7bec28dba5a94630d87",
+    "title": "PTAC 발표 자료를 두 창 구성 8장으로 최신화",
+    "change": "발표 자료 PPT와 PDF를 내용에 맞춘 색과 구성으로 바꾸고 시연 영상을 30~40초로 줄였다.",
+    "verification": "PPT 8장과 PDF 8쪽의 수가 같고 시연 영상이 들어 있는 것을 확인했다. 장표 내용은 이번 기록에서 다시 검토하지 않았다."
+  },
+  {
+    "project": "itoc",
+    "recorded_on": "2026-12-29",
+    "commit": "2dbf8c20a7b7411020e3186292a6d003a5aa513e",
+    "title": "PIOC 발표 자료에 AI 보안을 더해 12장으로 최신화",
+    "change": "AI 스킬 승인과 차단의 원리를 설명하는 장표 두 장을 더하고, 색과 구성을 바꾸고, 시연 영상을 30~40초로 줄였다.",
+    "verification": "PPT 12장과 PDF 12쪽의 수가 같고 시연 영상이 들어 있는 것을 확인했다. 장표 내용은 이번 기록에서 다시 검토하지 않았다."
+  },
+  {
     "project": "llm-wiki",
     "recorded_on": "2026-12-29",
     "title": "네 제품 연결 경험 정리와 기준으로 찾은 개선",
@@ -140,6 +156,22 @@
     "verification": "검증 결과 별도 확인 필요"
   },
   {
+    "project": "tac",
+    "recorded_on": "2026-12-29",
+    "commit": "108357274c821c283c2d70274c6ee98ca11c3a33",
+    "title": "PTAC 발표 자료를 읽는 포트폴리오용 8장으로 최신화",
+    "change": "한 장에 결론 하나와 근거 그림 하나만 두고 긴 설명은 노트로 옮겼다.",
+    "verification": "PPT 8장과 PDF 8쪽의 수가 같고 시연 영상이 들어 있는 것을 확인했다. 장표 내용은 이번 기록에서 다시 검토하지 않았다."
+  },
+  {
+    "project": "itoc",
+    "recorded_on": "2026-12-29",
+    "commit": "49a1bcbd71274d19f32c534664ae475309af846c",
+    "title": "PIOC 발표 자료를 읽는 포트폴리오용 10장으로 최신화",
+    "change": "한 장에 결론 하나와 근거 그림 하나만 두고 긴 설명은 노트로 옮겼다.",
+    "verification": "PPT 10장과 PDF 10쪽의 수가 같고 시연 영상이 들어 있는 것을 확인했다. 장표 내용은 이번 기록에서 다시 검토하지 않았다."
+  },
+  {
     "project": "data-studio",
     "recorded_on": "2026-12-28",
     "title": "PDAS 발표 자료를 핵심 12장으로 최신화",
@@ -162,12 +194,44 @@
     "verification": "검증 결과 별도 확인 필요"
   },
   {
+    "project": "tac",
+    "recorded_on": "2026-12-28",
+    "commit": "66b4ac2aa6bbf48f20189966ca344f44a32cd142",
+    "title": "PTAC 발표 자료를 12장으로 최신화",
+    "change": "장표의 글자를 줄이고 글꼴을 Pretendard로 바꿨다.",
+    "verification": "PPT 12장과 PDF 12쪽의 수가 같고 시연 영상이 들어 있는 것을 확인했다. 장표 내용은 이번 기록에서 다시 검토하지 않았다."
+  },
+  {
+    "project": "itoc",
+    "recorded_on": "2026-12-28",
+    "commit": "03f717044751f1b5055a9b353b1eeb87d6dcd26d",
+    "title": "PIOC 발표 자료를 19장으로 최신화",
+    "change": "장표의 글자를 줄이고 글꼴을 Pretendard로 바꿨다.",
+    "verification": "PPT 19장과 PDF 19쪽의 수가 같고 시연 영상이 들어 있는 것을 확인했다. 장표 내용은 이번 기록에서 다시 검토하지 않았다."
+  },
+  {
     "project": "lac",
     "recorded_on": "2026-12-28",
     "commit": "e727935c90068197d3f0084c0aa6a012700ee40f",
     "title": "PLAC 발표 자료(PPT 14장, PDF, 시연 영상) 추가",
     "change": "문서, 프로젝트 구성 관련 파일 3개 변경",
     "verification": "검증 결과 별도 확인 필요"
+  },
+  {
+    "project": "tac",
+    "recorded_on": "2026-12-28",
+    "commit": "e92ae211d3a89ffd2523f5ca1dbf9265eca1e5ef",
+    "title": "PTAC 발표 자료 추가",
+    "change": "제품을 소개하는 발표 자료 PPT 13장과 PDF를 추가했다.",
+    "verification": "PPT 13장과 PDF 13쪽의 수가 같고 시연 영상이 들어 있는 것을 확인했다. 장표 내용은 이번 기록에서 다시 검토하지 않았다."
+  },
+  {
+    "project": "itoc",
+    "recorded_on": "2026-12-28",
+    "commit": "ef61873e95fa334b3e9f2e4b36bc6b075d9df2fa",
+    "title": "PIOC 발표 자료 추가",
+    "change": "제품을 소개하는 발표 자료 PPT 12장과 PDF를 추가했다.",
+    "verification": "PPT 12장과 PDF 12쪽의 수가 같고 시연 영상이 들어 있는 것을 확인했다. 장표 내용은 이번 기록에서 다시 검토하지 않았다."
   },
   {
     "project": "lac",
