@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="docs/screenshots/network-log-hero.png" alt="Network.Log 첫 화면: 아침 바다 위 지구본에 Cisco 네트워크부터 LLM Wiki까지 프로젝트 지점이 이어진다">
+  <img src="docs/screenshots/network-log-hero.png" alt="Network.Log 첫 화면: 필요한 도구를 직접 만들며 배우는 엔지니어라는 소개와 자격증. 아침 바다 위 지구본에 Cisco 네트워크부터 LLM Wiki까지 프로젝트 지점이 이어진다">
 </p>
 
 # Network.Log · 클라우드 보안 프로젝트
@@ -12,13 +12,13 @@
 
 <table>
   <tr>
-    <td align="center"><a href="docs/presentation/LLM-WIKI.pdf"><img src="docs/presentation/web/wiki/01.webp" alt="LLM WIKI PPT 표지, 누르면 PDF 열기" width="280"></a><br><b>LLM WIKI</b> · 19장<br><a href="docs/presentation/LLM-WIKI.pdf">바로 보기</a> · <a href="docs/presentation/LLM-WIKI.pptx?raw=true">PPT 내려받기</a></td>
-    <td align="center"><a href="https://github.com/andyr3135-oss/LAC/blob/main/docs/presentation/PLAC.pdf"><img src="docs/presentation/web/plac/01.webp" alt="PLAC PPT 표지, 누르면 PDF 열기" width="280"></a><br><b>PLAC</b> · 9장<br><a href="https://github.com/andyr3135-oss/LAC/blob/main/docs/presentation/PLAC.pdf">바로 보기</a> · <a href="https://github.com/andyr3135-oss/LAC/raw/main/docs/presentation/PLAC.pptx">PPT 내려받기</a> · <a href="https://github.com/andyr3135-oss/LAC">저장소</a></td>
-    <td align="center"><a href="https://github.com/andyr3135-oss/Terminal-Access-Center-TAC/blob/main/docs/presentation/PTAC.pdf"><img src="docs/presentation/web/ptac/01.webp" alt="PTAC PPT 표지, 누르면 PDF 열기" width="280"></a><br><b>PTAC</b> · 8장<br><a href="https://github.com/andyr3135-oss/Terminal-Access-Center-TAC/blob/main/docs/presentation/PTAC.pdf">바로 보기</a> · <a href="https://github.com/andyr3135-oss/Terminal-Access-Center-TAC/raw/main/docs/presentation/PTAC.pptx">PPT 내려받기</a> · <a href="https://github.com/andyr3135-oss/Terminal-Access-Center-TAC">저장소</a></td>
+    <td align="center"><a href="docs/presentation/LLM-WIKI.pdf"><img src="docs/presentation/web/wiki/01.webp" alt="LLM WIKI PPT 표지, 누르면 PDF 열기" width="280"></a><br><b>LLM WIKI</b> · 20장<br><a href="docs/presentation/LLM-WIKI.pdf">바로 보기</a> · <a href="docs/presentation/LLM-WIKI.pptx?raw=true">PPT 내려받기</a></td>
+    <td align="center"><a href="https://github.com/andyr3135-oss/LAC/blob/main/docs/presentation/PLAC.pdf"><img src="docs/presentation/web/plac/01.webp" alt="PLAC PPT 표지, 누르면 PDF 열기" width="280"></a><br><b>PLAC</b> · 10장<br><a href="https://github.com/andyr3135-oss/LAC/blob/main/docs/presentation/PLAC.pdf">바로 보기</a> · <a href="https://github.com/andyr3135-oss/LAC/raw/main/docs/presentation/PLAC.pptx">PPT 내려받기</a> · <a href="https://github.com/andyr3135-oss/LAC">저장소</a></td>
+    <td align="center"><a href="https://github.com/andyr3135-oss/Terminal-Access-Center-TAC/blob/main/docs/presentation/PTAC.pdf"><img src="docs/presentation/web/ptac/01.webp" alt="PTAC PPT 표지, 누르면 PDF 열기" width="280"></a><br><b>PTAC</b> · 9장<br><a href="https://github.com/andyr3135-oss/Terminal-Access-Center-TAC/blob/main/docs/presentation/PTAC.pdf">바로 보기</a> · <a href="https://github.com/andyr3135-oss/Terminal-Access-Center-TAC/raw/main/docs/presentation/PTAC.pptx">PPT 내려받기</a> · <a href="https://github.com/andyr3135-oss/Terminal-Access-Center-TAC">저장소</a></td>
   </tr>
   <tr>
-    <td align="center"><a href="https://github.com/andyr3135-oss/Data-Studio/blob/main/docs/presentation/PDAS.pdf"><img src="docs/presentation/web/pdas/01.webp" alt="PDAS PPT 표지, 누르면 PDF 열기" width="280"></a><br><b>PDAS</b> · 9장<br><a href="https://github.com/andyr3135-oss/Data-Studio/blob/main/docs/presentation/PDAS.pdf">바로 보기</a> · <a href="https://github.com/andyr3135-oss/Data-Studio/raw/main/docs/presentation/PDAS.pptx">PPT 내려받기</a> · <a href="https://github.com/andyr3135-oss/Data-Studio">저장소</a></td>
-    <td align="center"><a href="https://github.com/andyr3135-oss/IT-Operations-Center-ITOC/blob/main/docs/presentation/PIOC.pdf"><img src="docs/presentation/web/pioc/01.webp" alt="PIOC PPT 표지, 누르면 PDF 열기" width="280"></a><br><b>PIOC</b> · 12장<br><a href="https://github.com/andyr3135-oss/IT-Operations-Center-ITOC/blob/main/docs/presentation/PIOC.pdf">바로 보기</a> · <a href="https://github.com/andyr3135-oss/IT-Operations-Center-ITOC/raw/main/docs/presentation/PIOC.pptx">PPT 내려받기</a> · <a href="https://github.com/andyr3135-oss/IT-Operations-Center-ITOC">저장소</a></td>
+    <td align="center"><a href="https://github.com/andyr3135-oss/Data-Studio/blob/main/docs/presentation/PDAS.pdf"><img src="docs/presentation/web/pdas/01.webp" alt="PDAS PPT 표지, 누르면 PDF 열기" width="280"></a><br><b>PDAS</b> · 10장<br><a href="https://github.com/andyr3135-oss/Data-Studio/blob/main/docs/presentation/PDAS.pdf">바로 보기</a> · <a href="https://github.com/andyr3135-oss/Data-Studio/raw/main/docs/presentation/PDAS.pptx">PPT 내려받기</a> · <a href="https://github.com/andyr3135-oss/Data-Studio">저장소</a></td>
+    <td align="center"><a href="https://github.com/andyr3135-oss/IT-Operations-Center-ITOC/blob/main/docs/presentation/PIOC.pdf"><img src="docs/presentation/web/pioc/01.webp" alt="PIOC PPT 표지, 누르면 PDF 열기" width="280"></a><br><b>PIOC</b> · 15장<br><a href="https://github.com/andyr3135-oss/IT-Operations-Center-ITOC/blob/main/docs/presentation/PIOC.pdf">바로 보기</a> · <a href="https://github.com/andyr3135-oss/IT-Operations-Center-ITOC/raw/main/docs/presentation/PIOC.pptx">PPT 내려받기</a> · <a href="https://github.com/andyr3135-oss/IT-Operations-Center-ITOC">저장소</a></td>
     <td align="center"><a href="https://github.com/andyr3135-oss/dot-whale/blob/main/docs/presentation/dot-whale.pdf"><img src="docs/presentation/web/whale/01.webp" alt="dot-whale PPT 표지, 누르면 PDF 열기" width="280"></a><br><b>dot-whale</b> · 7장<br><a href="https://github.com/andyr3135-oss/dot-whale/blob/main/docs/presentation/dot-whale.pdf">바로 보기</a> · <a href="https://github.com/andyr3135-oss/dot-whale/raw/main/docs/presentation/dot-whale.pptx">PPT 내려받기</a> · <a href="https://github.com/andyr3135-oss/dot-whale">저장소</a></td>
   </tr>
 </table>
@@ -31,37 +31,37 @@
 
 ## 웹사이트 화면
 
-2026-12-23에 게시본을 내려받아 찍었습니다. 이름과 연락처는 가렸습니다.
+2026-12-30에 최신화한 화면입니다. 이름과 연락처는 가렸습니다.
 
 <table>
   <tr><th>개발 로드맵</th><th>야간 모드</th></tr>
   <tr>
-    <td><img src="docs/screenshots/network-log-roadmap.png" alt="해도 모양의 개발 로드맵과 LAC 기반 구축, LLM Wiki 및 고도화 두 열"></td>
+    <td><img src="docs/screenshots/network-log-roadmap.png" alt="해도 모양의 개발 로드맵과 PLAC 기반 구축, LLM Wiki 및 고도화 두 열"></td>
     <td><img src="docs/screenshots/network-log-night.png" alt="밤바다와 달, 도시 불빛이 보이는 지구본 첫 화면"></td>
   </tr>
   <tr><th>날짜별 기록</th><th>개인 LLM Wiki 구성도</th></tr>
   <tr>
-    <td><img src="docs/screenshots/network-log-records.png" alt="9월부터 12월까지 기록 98건을 날짜별 점으로 표시한 달력"></td>
+    <td><img src="docs/screenshots/network-log-records.png" alt="9월부터 12월까지 기록 146건을 날짜별 점으로 표시한 달력"></td>
     <td><img src="docs/screenshots/network-log-llm-wiki.png" alt="네 제품의 기록이 다섯 질문 카드를 거쳐 공통 기준으로 이어지는 구성도"></td>
   </tr>
   <tr><th>기술</th><th>휴대폰 폭</th></tr>
   <tr>
-    <td><img src="docs/screenshots/network-log-skills.png" alt="네트워크, 서버, 리눅스, 제품 개발, 데이터 검증 다섯 묶음의 기술 태그"></td>
+    <td><img src="docs/screenshots/network-log-skills.png" alt="데이터 검증, 제품 개발, 리눅스, 서버, 네트워크가 바다 층으로 쌓인 기술"></td>
     <td align="center"><img src="docs/screenshots/network-log-mobile.png" width="240" alt="390px 폭의 첫 화면"></td>
   </tr>
 </table>
 
 | 항목 | 사이트에 표시된 내용 | 이 저장소의 최신 기록 |
 | --- | --- | --- |
-| 개발 로드맵 | LAC 기반 구축과 LLM Wiki 및 고도화 두 열 | 같음 |
-| 제품 이름 | LAC · TAC · Data Studio · ITOC | PLAC · PTAC · PDAS · PIOC. 네 제품이 같은 고래 심볼과 공통 색, 유리 메뉴를 쓴다. **사이트 반영 전** |
-| TAC → PTAC | 세 번째 개발판, 시험 65건 | 탭과 화면 분할이 있는 SSH 작업 공간, 새 디자인, PIOC 요청에서 접속과 결과 회신, 시험 109건. **사이트 반영 전** |
-| ITOC → PIOC | 시험 74건, 이전 메뉴의 화면 | 서버 장애 자동 접수, 엔지니어 레벨과 6등급 배지, PDAS로 여는 월간 보고서, AI 스킬 문지기와 PC 정기 점검, AI 모두 중단 단추, AI 보안 기록 한 화면, 위험한 순서의 승인 요청, 격리 환경 점검, 문지기 우회 차단, 도커 격리 환경, 시험 212건. 설정·당직·알림 화면 추가, 속도와 안정성, 추천 승인 보완. **사이트 반영 전** |
-| LAC → PLAC | 자동 접수 없음 | 서비스 장애와 디스크·메모리 부족을 PIOC에 자동 접수, 다른 서버 감시. **사이트 반영 전** |
-| Data Studio → PDAS | 수족관 없음 | 분석이 쌓이면 자라는 고래 수족관, PIOC 요청 기록으로 만드는 월간 보고서. **사이트 반영 전** |
-| LLM Wiki | 원문 28개, 인용 74개, 내부 링크 46개 (12.21 기준) | 원문 58개, 인용 244개, 내부 링크 153개. 네 제품 비교와 공통 기준 5개 채택, 세 제품에 적용. **사이트 반영 전** |
+| 개발 로드맵 | PLAC 기반 구축과 LLM Wiki 및 고도화 두 열 | 같음 |
+| 제품 이름 | PLAC · PTAC · PDAS · PIOC. 네 제품이 같은 고래 심볼과 공통 색, 유리 메뉴를 쓴다. | 같음 |
+| TAC → PTAC | 탭과 화면 분할이 있는 SSH 작업 공간, 새 디자인, PIOC 요청에서 접속과 결과 회신, 시험 109건. | 같음 |
+| ITOC → PIOC | 서버 장애 자동 접수, 엔지니어 레벨과 6등급 배지, PDAS로 여는 월간 보고서, AI 스킬 문지기와 PC 정기 점검, AI 모두 중단 단추, AI 보안 기록 한 화면, 위험한 순서의 승인 요청, 격리 환경 점검, 문지기 우회 차단, 도커 격리 환경, 시험 212건. 설정·당직·알림 화면 추가, 속도와 안정성, 추천 승인 보완. | 같음 |
+| LAC → PLAC | 서비스 장애와 디스크·메모리 부족을 PIOC에 자동 접수, 다른 서버 감시. | 같음 |
+| Data Studio → PDAS | 분석이 쌓이면 자라는 고래 수족관, PIOC 요청 기록으로 만드는 월간 보고서. | 같음 |
+| LLM Wiki | 원문 58개, 인용 244개, 내부 링크 153개. 네 제품 비교와 공통 기준 5개 채택, 세 제품에 적용. | 같음 |
 
-사이트에 반영할 새 화면입니다. 서버와 사람, 요청은 모두 시험용입니다.
+사이트에 반영한 네 제품의 화면입니다. 서버와 사람, 요청은 모두 시험용입니다.
 
 <table>
   <tr><th>PLAC 대시보드</th><th>PTAC 작업 공간</th></tr>
