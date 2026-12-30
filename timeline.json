@@ -88,6 +88,20 @@
   },
   {
     "project": "data-studio",
+    "recorded_on": "2026-12-30",
+    "title": "PDAS 발표 자료 최신화",
+    "change": "발표 자료의 화면과 시연 영상을 새 디자인으로 바꾸고 스윔레인을 더해 10장으로 만들었다.",
+    "verification": "장표 화면과 파일 형식을 확인했다. 실제 PowerPoint에서의 영상 재생은 확인하지 않았다."
+  },
+  {
+    "project": "data-studio",
+    "recorded_on": "2026-12-30",
+    "title": "PDAS 저장소 첫 화면을 가볍게 정리",
+    "change": "저장소 첫 화면의 그림을 핵심 화면만 남기고 나머지를 화면 모음 문서로 옮겼다.",
+    "verification": "문서의 링크와 그림 경로를 검사해 깨진 것이 없음을 확인했다. 프로그램 동작은 바뀌지 않았다."
+  },
+  {
+    "project": "data-studio",
     "recorded_on": "2026-12-29",
     "title": "PDAS 발표 자료를 보고서 구성 9장으로 최신화",
     "change": "발표 자료 PPT와 PDF를 보고서 구성의 9장으로 바꿨다.",
